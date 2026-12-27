@@ -1,18 +1,3 @@
-do
-    local ok, username = pcall(function()
-        local player = entity.get_local_player()
-        return player and player.Name
-    end)
-    if not ok or not username or username=="" then
-        client.error("nickname unavailable, unloading.")
-        return
-    end
-    if username ~= "Master_7979799" then
-        client.error("wrong nickname, unloading.")
-        return
-    end
-end
-
 local abs = math.abs
 local sin = math.sin
 local cos = math.cos
